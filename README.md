@@ -5,7 +5,7 @@
 
 Консольная утилита для фильтрации и анализа списка задач из JSON-файла.
 
-Репозиторий: https://github.com/USERNAME/tasktracker-cli
+Репозиторий: https://github.com/rphhhhh/tasktracker-cli
 
 ## Вариант
 
@@ -40,7 +40,7 @@ tasktracker-cli/
 Нужен Python 3.10 или новее. Внешних зависимостей нет.
 
 ```bash
-git clone https://github.com/USERNAME/tasktracker-cli.git
+git clone https://github.com/rphhhhh/tasktracker-cli.git
 cd tasktracker-cli
 ```
 
@@ -105,4 +105,4 @@ python -m unittest discover tests -v
 
 ## Автор
 
-ФИО: ______, группа: ______
+ФИО: Нордукян Рафаэль Арамаисович, группа: ИТ-5
