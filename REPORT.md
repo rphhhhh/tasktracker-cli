@@ -7,19 +7,21 @@
 ## git log --graph --oneline --all
 
 ```
-*   de7ad22 chore: merge feature/cli into main
+* 7e5dd98 (HEAD -> main, origin/main, origin/HEAD) docs: add author and repository link
+* 8be4db6 docs: add lab report
+*   3389262 chore: merge feature/cli into main
 |\  
-| * 58956b4 docs: add usage examples
-| * fc4e7cc chore: add sample input data
-| * 94b6e44 feat: add CLI interface with argparse
-| * dd87301 feat: implement file IO with pathlib and error handling
+| * b38c5aa (origin/feature/cli, feature/cli) docs: add usage examples
+| * 58242a6 chore: add sample input data
+| * 2c2898d feat: add CLI interface with argparse
+| * e4f7bdb feat: implement file IO with pathlib and error handling
 |/  
-*   a0ce650 chore: merge feature/refactoring into main
+*   28b302b chore: merge feature/refactoring into main
 |\  
-| * 3dd77f5 test: add unit tests for factories and pipeline
-| * c153e95 refactor: split LR8 code into modular package
+| * 282f5ec (origin/feature/refactoring, feature/refactoring) test: add unit tests for factories and pipeline
+| * b1dfe5a refactor: split LR8 code into modular package
 |/  
-* 9c0d93b chore: initialize project with gitignore and license
+* b6b191b chore: initialize project with gitignore and license
 ```
 
 ## python -m unittest discover tests -v
